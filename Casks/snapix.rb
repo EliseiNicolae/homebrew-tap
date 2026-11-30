@@ -1,6 +1,6 @@
 cask "snapix" do
-  version "2.1.46"
-  sha256 "298a1f1e9815aa5d1d1cef9e767043d48a87d4aeb64a48fb769ad68761369cbd"
+  version "2.1.47"
+  sha256 "fd047866cc8e23deea7cb1f26ce487f6da8ebe6de6496edfc901ba2134e467e0"
 
   url "https://cdn.snapix.app/releases/v#{version}/Snapix.zip"
   name "Snapix"
