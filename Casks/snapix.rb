@@ -1,8 +1,8 @@
 cask "snapix" do
-  version "2.1.57"
-  sha256 "088c5e225de256d3642a18e32179d80b0aa2e88e5f0ada18be7f435dfdd9768a"
+  version "2.1.58"
+  sha256 "2fd3f9df699f301a4c3a5c4c679b7d79c4464d34b3ab4310be01f8d74ba0e133"
 
-  url "https://cdn.snapix.app/releases/v#{version}/Snapix.zip"
+  url "https://cdn.snapix.app/releases/v#{version}/SnapixInstaller.zip"
   name "Snapix"
   desc "Screen capture tool with annotation, blur and on-device text recognition"
   homepage "https://snapix.app/"
